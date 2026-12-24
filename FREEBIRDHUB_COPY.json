@@ -1,0 +1,10 @@
+{
+  "source_repository": "https://github.com/regcommunity/freebird.eil67.input-layer.eil",
+  "source_commit": "9fafbcc6e3b98b91c1c2f08649e09e2214dae9bf",
+  "source_tag": "v2.0.0",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.input-layer.eil",
+  "target_tag": "v2.0.0",
+  "content": "Registered artefacts, module identities, and module versions are unchanged.",
+  "changes": "Active repository locations and workspace commit lock updated for FreeBIRDHub.",
+  "scope": "The selected source release and its Git history; historical refs and releases remain upstream."
+}

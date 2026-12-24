@@ -1,0 +1,11 @@
+{
+  "version": "v0.9.1",
+  "source_repository": "https://github.com/RBirdwatcher/freebird.eil67.input-layer.eil",
+  "source_branch": "feat/match_ecb_file_headers",
+  "source_commit": "49d84e153ddf6f6d0cc035bca15fe5a5a14a20c0",
+  "source_content_version": "v9.7.0-ecb68.1",
+  "target_repository": "https://github.com/FreeBIRDHub/freebird.eil67.input-layer.eil",
+  "previous_target_commit": "821ea4b1d963cc31515d5c680aef8a3cab194d31",
+  "copied_on": "2026-11-18",
+  "content_policy": "CSV, code and fixture bytes retained; release metadata, dependency pins and report-package versions updated."
+}

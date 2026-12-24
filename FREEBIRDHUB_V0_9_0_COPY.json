@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "copied_on": "2026-11-18",
+  "version": "v0.9.0",
+  "repository": "FreeBIRDHub/freebird.eil67.input-layer.eil",
+  "source": {
+    "repository_url": "https://github.com/RBirdwatcher/freebird.eil67.input-layer.eil",
+    "ref": "v9.7.0",
+    "commit": "14c10c62d0ac22e37e574a2b2f268796fdf49cef",
+    "version": "v9.7.0"
+  },
+  "history_preserved": true,
+  "csv_content_unchanged": true,
+  "scope": "Workspace and transitive module manifest dependencies"
+}

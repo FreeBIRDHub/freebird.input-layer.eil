@@ -1,0 +1,206 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube.csv",
+      "row_selector": "ECB export: LAYER = 'EIL' Input layer cubes carry the _EIL suffix in v0.9.15.",
+      "rows_expected": 117,
+      "rows_written": 117,
+      "semantic_type": "cube",
+      "sha256": "68533885e38838fd12e1095117d30a1b9284b1ffec63316e4ef2cfa4601a2e1b",
+      "source_file": "artefacts/smcubes_artefacts/cube.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_group.csv",
+      "row_selector": "empty schema artefact",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "cube_group",
+      "sha256": "24df38ff80b6096a486a870b5e8b1df95977f2ef397821f3faf9d599ce8152d8",
+      "source_file": "artefacts/smcubes_artefacts/cube_group.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_group_item.csv",
+      "row_selector": "empty schema artefact",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "cube_group_item",
+      "sha256": "a2f9b9aa6b8855170c8a9d30c6ab9e1341313d320208c6850af41897725fa59e",
+      "source_file": "artefacts/smcubes_artefacts/cube_group_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_hierarchy.csv",
+      "row_selector": "empty schema artefact",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "cube_hierarchy",
+      "sha256": "ad221e7c089a28ba8ad662a7e5240b3528482fb99cf15b89f4a496227d9946f2",
+      "source_file": "artefacts/smcubes_artefacts/cube_hierarchy.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_hierarchy_node.csv",
+      "row_selector": "empty schema artefact",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "semantic_type": "cube_hierarchy_node",
+      "sha256": "e473fdeee4284d0d1bf7f739eefed57a2d9141c147b8fd89c7d5b2567f462dd7",
+      "source_file": "artefacts/smcubes_artefacts/cube_hierarchy_node.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_relationship.csv",
+      "row_selector": "ECB export: type ASS and both cube endpoints in the module's EIL layer Input layer cubes carry the _EIL suffix in v0.9.15.",
+      "rows_expected": 277,
+      "rows_written": 277,
+      "semantic_type": "cube_relationship",
+      "sha256": "656942f0c3326714453e7ba93570b4372517cdee3afe8550cfb76776a7061f0c",
+      "source_file": "artefacts/smcubes_artefacts/cube_relationship.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "row_selector": "ECB items owned by selected EIL cubes, plus test_id and cube-specific uniqueID per cube Input layer cubes carry the _EIL suffix in v0.9.15.",
+      "rows_expected": 1765,
+      "rows_written": 1765,
+      "semantic_type": "cube_structure_item",
+      "sha256": "0a7408a726bde5bb894a9cb1ab9035e8684ffe18bc838433862086cfc9c9ec1d",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_relationship.csv",
+      "row_selector": "ECB mappings for selected EIL ASS relationships; endpoint codes resolved to exact module structure-item IDs",
+      "rows_expected": 1561,
+      "rows_written": 1561,
+      "semantic_type": "cube_structure_item_relationship",
+      "sha256": "7e5473571137d0b540d84726404097d4c549be8baa6f1c8c37400493bd52b078",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_relationship.csv"
+    }
+  ],
+  "based_on_release": {
+    "branch": "regcommunity-demo-1.2.0",
+    "commit": "24c443e75c4062b3414df59b2b9f8f39c1d4d406",
+    "note": "Updated module content and metadata; see Git history and RELEASE_NOTES.md.",
+    "repository_url": "https://github.com/regcommunity/freebird.eil67.input-layer.eil"
+  },
+  "copied_from": {
+    "branch": "v1.2.0",
+    "commit": "02359129fe385d8c5c0786409466fbe66bb11900",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/freebird.eil67.input-layer.eil"
+  },
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.reference-definition-extensions.shared",
+      "freebird.reference-definitions.shared"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.reference-definition-extensions.shared": "v1.3.0",
+    "freebird.reference-definitions.shared": "v1.3.0"
+  },
+  "ecb_import": {
+    "baseline_commit": "4c3ff3ac23811741813690bf57be649a236add81",
+    "description": "ECB BIRD export downloaded by the repository owner",
+    "download_directory": "entities-11_11_2026_9_57_19 AM",
+    "files": {
+      "cube.csv": {
+        "selected_rows": 117,
+        "sha256": "ff467fd1eeb24f489f82dec0c6e011b230ad53420f51088df65edf3a2e8467b4",
+        "total_rows": 12611
+      },
+      "cube_structure_item.csv": {
+        "selected_rows": 1531,
+        "sha256": "c7afa6760598ced14a4cadc7ea3b87f0113bc395240a4e064c9a0fdb16843a56",
+        "total_rows": 74832
+      }
+    },
+    "imported_on": "2026-11-11",
+    "other_payloads_unchanged": true,
+    "transformations": [
+      "Select cube.csv rows with LAYER = 'EIL' and structure items belonging to those cubes.",
+      "Drop DI_EXPORT and the empty trailing CSV column; preserve the remaining official columns.",
+      "Remove the final _EIL from cube CUBE_ID and CODE and the owning-cube component of item IDs.",
+      "Use CUBE__CODE__0 for structure-item IDs and remap associated-item references if present.",
+      "Add CUBE__test_id__0 and CUBE__CUBE_uniqueID__0 with CODE and VARIABLE_ID populated; other fields blank.",
+      "Keep human-readable cube NAME and all other official field values unchanged."
+    ]
+  },
+  "ecb_relationship_import": {
+    "based_on_commit": "7fc2e7d9ddfdf204ff6507152681cd97ed258d98",
+    "based_on_version": "v4.0.0",
+    "description": "Official ECB BIRD export supplied by the repository owner",
+    "download_directory": "entities-11_11_2026_9_57_19 AM",
+    "files": {
+      "cube_relationship.csv": {
+        "selected_rows": 277,
+        "sha256": "0313888256dd82d04be5366cb6347ff06f0dafbe8d2b4e58fa3df67f1a57dd62",
+        "total_rows": 2059
+      },
+      "cube_structure_item_relationship.csv": {
+        "selected_rows": 1561,
+        "sha256": "05481eb8e52de2d8f8b73d5c2dcada43a687b2732ba5bdb3cc2055ebffa2e319",
+        "total_rows": 6920
+      }
+    },
+    "imported_on": "2026-11-12",
+    "other_payloads_unchanged": true,
+    "selection": "CUBE_RELATIONSHIP_TYPE = ASS and both endpoint cubes have official LAYER = EIL and exist in this module",
+    "transformations": [
+      "Keep ASS associations only when both endpoint cubes belong to this module EIL layer.",
+      "Remove only the final _EIL suffix from primary and foreign cube references.",
+      "Preserve official relationship IDs and all remaining relationship values.",
+      "Resolve official item CODE columns to exact existing CUBE_STRUCTURE_ITEM_ID values ending in __0.",
+      "Keep the module CSV headers and assign mapping technical IDs from 1 through 1561."
+    ]
+  },
+  "extracted_from": {
+    "branch": "feat/f04_05_inline",
+    "commit": "e00d0d4f9a84f52034e9b0d2a8587c2ce9466995",
+    "path": "modules/freebird.eil67.input-layer.eil",
+    "repository_url": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2"
+  },
+  "module_id": "freebird.input-layer.eil",
+  "module_type": "input_layer",
+  "notes": [
+    "Input-layer cubes and structural items.",
+    "Coordinated RBirdwatcher release v9.5.0; all selected content-module dependencies use v9.5.0.",
+    "Coordinated RBirdwatcher release v9.6.0; dependency tags and exact commit pins updated together.",
+    "Coordinated RBirdwatcher release v9.7.0; dependency tags and exact commit pins updated together.",
+    "BIRD 6.8 header-alignment testing branch based on v9.7.0; see BIRD_6_8_HEADER_MIGRATION.json for preserved values and compatibility.",
+    "FreeBIRDHub v0.9.1 copies the verified RBirdwatcher BIRD 6.8 content; dependencies select v0.9.1 tags and exact FreeBIRDHub commits.",
+    "v0.9.2: coordinated module versions, tags and exact dependency commits; content preserved.",
+    "v0.9.3: coordinated FINREP module and test-suite release with exact dependency pins; includes the published F04.01 parent cube-link repair.",
+    "FreeBIRDHub release v0.9.6; module version, dependency versions, dependency tags and exact commit pins updated together.",
+    "FreeBIRDHub release v0.9.8; content of BIRD-Software-Solutions freebird.input-layer.eil v0.9.8 (a65588eda0c2), with release repository URLs and exact dependency commit pins pointing at FreeBIRDHub.",
+    "FreeBIRDHub release v0.9.9: content unchanged; dependencies pinned to their v0.9.9 commits.",
+    "FreeBIRDHub release v0.9.10: content unchanged; dependencies pinned to their v0.9.10 commits.",
+    "FreeBIRDHub release v0.9.11: content unchanged; dependencies pinned to their v0.9.11 commits.",
+    "FreeBIRDHub release v0.9.12: content unchanged; dependencies pinned to their v0.9.12 commits.",
+    "FreeBIRDHub release v0.9.13: content unchanged; dependencies pinned to their v0.9.13 commits.",
+    "FreeBIRDHub release v0.9.14: content unchanged; dependencies pinned to their v0.9.14 commits.",
+    "FreeBIRDHub release v0.9.15: input layer cubes carry the ECB's _EIL suffix (3 files); dependencies pinned to their v0.9.15 commits."
+  ],
+  "origin_repository_source": {
+    "branch": "v0.9.3",
+    "commit": "86813debc8f0bf5773125326cf4c19dd5d34a219",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.eil67.input-layer.eil"
+  },
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.input-layer.eil"
+  },
+  "smcubes_standard": "2.0",
+  "source_commit": "7591fcfbd9600f9eed29e569939ecb960a334a70",
+  "source_repo": "https://github.com/BIRD-Software-Solutions/modular_artifacts_eil_67_sm2",
+  "status": "release",
+  "version": "v1.3.0"
+}

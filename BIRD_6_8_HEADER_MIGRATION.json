@@ -1,0 +1,221 @@
+{
+  "baseline_tag": "v9.7.0",
+  "baseline_commit": "14c10c62d0ac22e37e574a2b2f268796fdf49cef",
+  "version": "v9.7.0-ecb68.1",
+  "branch": "feat/match_ecb_file_headers",
+  "files": [
+    {
+      "path": "artefacts/smcubes_artefacts/cube_structure_item_relationship.csv",
+      "rows": 1561,
+      "old_header": [
+        "ID",
+        "CUBE_RELATIONSHIP_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO",
+        "PRIMARY_CUBE_STRUCTURE_ITEM_ID",
+        "FOREIGN_CUBE_STRUCTURE_ITEM_ID"
+      ],
+      "header": [
+        "ID",
+        "CUBE_RELATIONSHIP_ID",
+        "PRIMARY_CUBE_STRUCTURE_ITEM_CODE",
+        "FOREIGN_CUBE_STRUCTURE_ITEM_CODE",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "b90b039e3d39a25832ffa9cc27ec11dab0c3967cc16bf34f571c1125637117c0",
+      "sha256": "665bee8f8d806ad3e1c887a20b422c490950468bf06bb553beb560450014eae6"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/cube_hierarchy.csv",
+      "rows": 0,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_HIERARCHY_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION",
+        "CUBE_HIERARCHY_TYPE",
+        "FRAMEWORK_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "CUBE_HIERARCHY_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION",
+        "CUBE_HIERARCHY_TYPE",
+        "FRAMEWORK_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "c02c4079e441d2df59afcd9ccbbd9beba9ca01b6d83c59cb89bbcf15b952dc84",
+      "sha256": "ad221e7c089a28ba8ad662a7e5240b3528482fb99cf15b89f4a496227d9946f2"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/cube_relationship.csv",
+      "rows": 277,
+      "old_header": [
+        "CUBE_RELATIONSHIP_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "NAME",
+        "CODE",
+        "VALID_FROM",
+        "VALID_TO",
+        "DESCRIPTION",
+        "PRIMARY_CUBE_ID",
+        "FOREIGN_CUBE_ID",
+        "CUBE_RELATIONSHIP_TYPE",
+        "PRIMARY_CUBE_CARDINALITY",
+        "FOREIGN_CUBE_CARDINALITY",
+        "PRIMARY_CUBE_MANDATORINESS",
+        "FOREIGN_CUBE_MANDATORINESS",
+        "PARENT_DISCRIMINATOR",
+        "ASSOCIATED_MEMBER_ID",
+        "IS_IDENTIFYING"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_RELATIONSHIP_ID",
+        "CODE",
+        "NAME",
+        "DESCRIPTION",
+        "CUBE_RELATIONSHIP_TYPE",
+        "PRIMARY_CUBE_ID",
+        "FOREIGN_CUBE_ID",
+        "PRIMARY_CUBE_CARDINALITY",
+        "FOREIGN_CUBE_CARDINALITY",
+        "PRIMARY_CUBE_MANDATORINESS",
+        "FOREIGN_CUBE_MANDATORINESS",
+        "IS_IDENTIFYING",
+        "PARENT_DISCRIMINATOR",
+        "ASSOCIATED_MEMBER_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "3901af4a4f77702b300839e477f0adbcd5f9052c7f54d81344bb107a62f4c20b",
+      "sha256": "8f3c3a3e5865ceb5a0bb81402f52742dedd5e9ad72a1107090d934f1968fb3ba"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/cube_group_item.csv",
+      "rows": 0,
+      "old_header": [
+        "ID",
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_GROUP_ID",
+        "CUBE_ID",
+        "VALID_FROM",
+        "VALID_TO",
+        "ORDER_NUMBER"
+      ],
+      "header": [
+        "ID",
+        "ORDER_NUMBER",
+        "CUBE_GROUP_ID",
+        "CUBE_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "b6b750ce8e5c655ed828c0ac74af9800ed5b8b6de6ef14b5941924ab3605faac",
+      "sha256": "a2f9b9aa6b8855170c8a9d30c6ab9e1341313d320208c6850af41897725fa59e"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/cube_group.csv",
+      "rows": 0,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_GROUP_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_GROUP_ID",
+        "NAME",
+        "CODE",
+        "DESCRIPTION",
+        "VALID_FROM",
+        "VALID_TO"
+      ],
+      "old_sha256": "00037bf1ca22d1befe1b0aac6e7375f6765c9ffe4db4acc974f3aa853e0c66eb",
+      "sha256": "24df38ff80b6096a486a870b5e8b1df95977f2ef397821f3faf9d599ce8152d8"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/cube_hierarchy_node.csv",
+      "rows": 0,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_HIERARCHY_NODE_ID",
+        "CUBE_HIERARCHY_ID",
+        "CODE",
+        "NAME",
+        "LEVEL_NUMBER",
+        "PARENT_CUBE_HIERARCHY_NODE_ID",
+        "CUBE_GROUP_ID",
+        "VALID_FROM",
+        "ORDER_NUMBER",
+        "VALID_TO",
+        "COLOUR"
+      ],
+      "header": [
+        "CUBE_HIERARCHY_NODE_ID",
+        "CUBE_HIERARCHY_ID",
+        "CODE",
+        "NAME",
+        "LEVEL_NUMBER",
+        "PARENT_CUBE_HIERARCHY_NODE_ID",
+        "CUBE_GROUP_ID",
+        "MAINTENANCE_AGENCY_ID",
+        "VALID_FROM",
+        "ORDER_NUMBER",
+        "COLOUR",
+        "VALID_TO"
+      ],
+      "old_sha256": "0711ac1781bc15ae0eba08f54b77e49e2ca5041b7446955bc5f96b96287f329e",
+      "sha256": "e473fdeee4284d0d1bf7f739eefed57a2d9141c147b8fd89c7d5b2567f462dd7"
+    },
+    {
+      "path": "artefacts/smcubes_artefacts/cube.csv",
+      "rows": 117,
+      "old_header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_ID",
+        "NAME",
+        "CODE",
+        "FRAMEWORK_ID",
+        "CUBE_TYPE",
+        "LAYER",
+        "DESCRIPTION",
+        "VALID_FROM",
+        "VALID_TO",
+        "IS_PUBLISHED"
+      ],
+      "header": [
+        "MAINTENANCE_AGENCY_ID",
+        "CUBE_ID",
+        "NAME",
+        "CODE",
+        "FRAMEWORK_ID",
+        "CUBE_TYPE",
+        "LAYER",
+        "DESCRIPTION",
+        "VALID_FROM",
+        "VALID_TO",
+        "DI_EXPORT",
+        "IS_PUBLISHED"
+      ],
+      "old_sha256": "fc3593824e2fa1eef6e84b932fe62de024d3e068ecd6f944ab3e8e60ab2fc1a1",
+      "sha256": "2d0902e3d1c7db3f573e000d593e94a2aef6d695cda92cdb9b4b62c266a22da4"
+    }
+  ],
+  "archived_removed_values": [],
+  "compatibility_notes": []
+}
